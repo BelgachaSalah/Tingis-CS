@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classement</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <sidebar class="sidebar">
+            <div class="logo">
+               <img style="height: 35px;" src="img/Tingis Icon.png" alt="">
+            </div>
+            <nav class="nav-icons">
+                <div class="nav-item active">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/>
+                    </svg>
+                </div>
+                <div class="nav-item" id="open-form" title="Ajouter une entrée">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a1.003 1.003 0 000-1.42l-1.75-1.75a1.003 1.003 0 00-1.42 0L15.13 5.78l3.75 3.75 1.83-1.49z"/>
+                    </svg>
+                </div>
+                
+            </nav>
+        
+        </sidebar>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px;">
+                <h1 class="page-title" style="margin-bottom: 0;">Tableau de bord</h1>
+                <button id="refresh-btn" class="refresh-button-icon" title="Actualiser les données">🔄</button>
+            </div>
+
+            <!-- Section Statistiques -->
+            <div class="stats-section">
+                <div class="stat-card">
+                    <div id="month-count" class="stat-value"></div>
+                    <div class="stat-badge">✓</div>
+                    <div class="stat-label"><strong>Total </strong> / par mois</div>
+                </div>
+                <div class="stat-card">
+                    <div id="day-count" class="stat-value"></div>
+                    <div class="stat-badge badge-blue">✦</div>
+                    <div class="stat-label"><strong>Total </strong> / par jour</div>
+                </div>
+                <div class="stat-card timer-card">
+                    <div class="timer-label">Temps restant avant la fin<br>🔥</div>
+                    <div class="timer-value" id="timer">12:06:42</div>
+                    <div class="timer-note">Seules les trois premières places recevront des prix</div>
+                </div>
+            </div>
+
+            <!-- Players Section -->
+            <div class="players-section">
+                <div class="player-card featured">
+                    <div class="player-header">
+                        <div class="player-info">
+                            <div>
+                                <div class="player-name">Blademir Malina Tori</div>
+                                <div class="player-handle">@popy_bob</div>
+                            </div>
+                        </div>
+                        <div class="medal">🥇</div>
+                    </div>
+                    <div class="player-stats">
+                        <div class="stat-item">
+                            <div class="stat-label">VICTOIRES</div>
+                            <div class="stat-value">443</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-label">MATCHS</div>
+                            <div class="stat-value">778</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-label">POINTS</div>
+                            <div class="stat-value">44,872</div>
+                        </div>
+                    </div>
+                    <div class="player-badges">
+                        <div class="badge">🎖 32,421</div>
+                        <div class="badge">💎 17,500</div>
+                    </div>
+                </div>
+
+                <div class="player-card">
+                    <div class="player-header">
+                        <div class="player-info">
+                            <div>
+                                <div class="player-name">Robert Fox</div>
+                                <div class="player-handle">@robert_fox</div>
+                            </div>
+                        </div>
+                        <div class="rank-badge">2</div>
+                    </div>
+                    <div class="player-stats">
+                        <div class="stat-item">
+                            <div class="stat-label">VICTOIRES</div>
+                            <div class="stat-value">440</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-label">MATCHS</div>
+                            <div class="stat-value">887</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-label">POINTS</div>
+                            <div class="stat-value">42,515</div>
+                        </div>
+                    </div>
+                    <div class="player-badges">
+                        <div class="badge">🎖 31,001</div>
+                        <div class="badge">💎 17,421</div>
+                    </div>
+                </div>
+
+                <div class="player-card">
+                    <div class="player-header">
+                        <div class="player-info">
+                            <div>
+                                <div class="player-name">Molida Glinda</div>
+                                <div class="player-handle">@molida_glinda</div>
+                            </div>
+                        </div>
+                        <div class="rank-badge">3</div>
+                    </div>
+                    <div class="player-stats">
+                        <div class="stat-item">
+                            <div class="stat-label">VICTOIRES</div>
+                            <div class="stat-value">412</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-label">MATCHS</div>
+                            <div class="stat-value">756</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-label">POINTS</div>
+                            <div class="stat-value">40,550</div>
+                        </div>
+                    </div>
+                    <div class="player-badges">
+                        <div class="badge">🎖 30,987</div>
+                        <div class="badge">💎 17,224</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tableau des ventes -->
+            <div class="ranking-section">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                    <h2>Tableau des ventes</h2>
+                    <a href="https://docs.google.com/spreadsheets/d/1gm5cKWtAu2nHIxs53VW8TR9gSa7ilnJoGySvzJd1DA4/edit?gid=0" target="_blank" class="btn primary" style="text-decoration: none; font-size: 14px;">📊 Voir la feuille complète</a>
+                </div>
+                <table class="ranking-table">
+                    <thead>
+                        <tr>
+                            <th>TimeStamp <span class="sort-icon">⇅</span></th>
+                            <th>agent</th>
+                            <th>client</th>
+                            <th>number</th>
+                            <th>comment</th>
+                         
+                        </tr>
+                    </thead>
+                    <tbody>
+                      
+                    </tbody>
+                </table>
+                <div style="margin-top: 10px;" class="pagination" id="pagination">
+                    <button id="prev-page" class="btn secondary" disabled>Prev</button>
+                    <span id="page-info">Page 1</span>
+                    <button id="next-page" class="btn primary">Next</button>
+                </div>
+            </div>      
+            <!-- End Tableau des ventes-->
+        </main>
+    </div>
+
+    <div class="modal-overlay" id="modal-overlay" aria-hidden="true">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <h3 id="modal-title">Nouvelle vente</h3>
+            <form id="entry-form">
+                <label>Nom de l'agent
+                    <input type="text" id="agent-name" name="agent" required>
+                </label>
+                <label>Nom du client
+                    <input type="text" id="client-name" name="client" required>
+                </label>
+                <label>Numéro du client
+                    <input type="tel" id="client-number" name="number" placeholder="+33 612345678" inputmode="numeric" pattern="[\+]?[0-9]{9,15}" maxlength="15" required>
+                </label>
+                <label>Commentaire
+                    <textarea id="comment" name="comment" rows="3"></textarea>
+                </label>
+                <label>Code d'accès
+                    <input type="password" id="admin-code" name="admin-code" placeholder="Entrez le code">
+                </label>
+                <div class="modal-actions">
+                    <button type="button" id="cancel-btn" class="btn secondary">Annuler</button>
+                    <button type="submit" class="btn primary">Ajouter</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
