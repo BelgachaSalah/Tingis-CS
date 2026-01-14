@@ -56,6 +56,10 @@ function onTimerComplete() {
     console.log('Timer completed');
 }
 
+// iwa hna nchoufou lblan kifach dayr wach zin wlla la 
+// wallayni hadchi rah 7alawa a ras l 9alawa 
+
+
 // Utility functions
 function escapeHtml(text) {
     if (!text && text !== 0) return '';
@@ -64,7 +68,7 @@ function escapeHtml(text) {
         .replace(/</g, '&lt;')
         .replace(/>/g, '&gt;')
         .replace(/"/g, '&quot;')
-        .replace(/'/g, '&#039;');
+	/usr/bin/bash: line 1: q: command not found
 }
 
 function formatNumber(num) {
@@ -681,6 +685,10 @@ function loadEntriesFromSheet() {
             return resp.text();
         });
     }
+
+// o hna chouf w9tach 
+	// a babababaabababababababbbb
+/usr/bin/bash: line 1: wq: command not found
 
     // Try direct fetch first; if blocked by CORS, fall back to a public CORS proxy
     fetchText(url)
